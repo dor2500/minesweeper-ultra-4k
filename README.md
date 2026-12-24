@@ -129,3 +129,7 @@ go build -ldflags "-H windowsgui -s -w" -o "Minesweeper XP Ultra 4K.exe"
 
 ## 📄 License
 This project is open source and available under the [MIT License](LICENSE).
+
+## תנאי שימוש ופרטיות | Terms and Privacy
+
+[תנאי שימוש | Terms of Use](TERMS.md) · [מדיניות פרטיות | Privacy Policy](PRIVACY.md)
